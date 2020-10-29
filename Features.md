@@ -1,6 +1,6 @@
 ## User 
 
-* Email Login In with Code
+- [ ] Email Login In with Code
 
 ## Core Feature
 
@@ -29,3 +29,6 @@
 
 ## Design Proto
 ![](https://cdn.dribbble.com/users/2328616/screenshots/14360877/media/8cd0dd2ab88ecd6459d1ede16cde49e7.png)
+* Customize side image.
+* Customize Steps and Fields.
+* Customize Validation.
