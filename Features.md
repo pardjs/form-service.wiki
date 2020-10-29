@@ -32,3 +32,7 @@
 * Customize side image.
 * Customize Steps and Fields.
 * Customize Validation.
+* Customize Theme Color.
+
+
+![](https://cdn.dribbble.com/users/883236/screenshots/14056272/media/fad0fd0834390010208ee5cf1b5deed3.png)
